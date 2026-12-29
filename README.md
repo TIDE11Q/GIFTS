@@ -53,6 +53,17 @@ special thanks to @MavaKorolev for this awesome art!!! TYSM
 ㅤㅤㅤㅤㅤ
 
 <hr>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤ
 
+<p align="center">
+  all gifts im getting are being putted on my main page for some time b4 being added here
 
-  
+  <p align="center">
+    to send me a gift, you can text me on  <a href="https://discord.com/users/857726017874690058"> discord</a> 
+    
+   <p align="center">
+  <img width="50" height="50" alt="a69d281960496598ad3aa5b71484da91" src="https://github.com/user-attachments/assets/d19e9666-0087-4835-be21-e583d3c33245" />
