@@ -60,7 +60,7 @@ special thanks to @MavaKorolev for this awesome art!!! TYSM
 ㅤㅤㅤㅤㅤㅤ
 
 <p align="center">
-  all gifts im getting are being putted on my main page for some time b4 being added here
+  all gifts im getting are being putted on my main page for some time b4 being added here. also prob will create sp page for gifts in the future too
 
   <p align="center">
     to send me a gift, you can text me on  <a href="https://discord.com/users/857726017874690058"> discord</a> 
