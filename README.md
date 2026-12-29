@@ -15,8 +15,7 @@
 (SPECIAL THANKS TO A @drayywoo , @urlovelynav , @Aku-romo , @itsritsu , @Wawwaap ;; and everyone who congratulated me at this day for alllll these precious gifts, words, time and presence in my life! youve made my day specially super mega special and i'll keep it in my heart full of warmth ♡)
 
 
-<p align="center"> 
- 17.09.2026
+  17.09.2026
 
 
 <hr>
@@ -37,9 +36,9 @@
 
 <p align="center">
 special thanks to @MavaKorolev for this awesome art!!! TYSM 
-
-
-
+ㅤㅤ
+ㅤㅤ
+ㅤㅤ
 <p align="center">
   08.12.26
 ㅤ
